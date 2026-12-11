@@ -10,7 +10,7 @@ const INITIAL_MESSAGE = 'Prem el botó per començar...'
 const uiMessage = ref(INITIAL_MESSAGE)
 const statusColor = ref('primary')
 const snackbar = ref({ show: false, text: '' })
-const theme = useTheme()
+const theme = useTheme() 
 
 // Què fem amb cada frase que ens arriba del micròfon
 function execute(text) {
