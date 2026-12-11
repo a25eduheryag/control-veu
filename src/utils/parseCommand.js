@@ -3,11 +3,7 @@
  * No sap res de Vue, del micròfon ni de la interfície.
  */
 export function parseCommand(text) {
-  const command = text
-    .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
+  const command = text.toLowerCase().trim()
 
   if (command.includes('saluda')) return { type: 'greet' }
   if (command.includes('ajuda')) return { type: 'help' }
